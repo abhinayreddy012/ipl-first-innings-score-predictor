@@ -2,6 +2,11 @@
 
 ## 🚀Live Demo
 https://ipl-first-innings-score-predictor-ffehurc8zkh2exq2vnawq9.streamlit.app/
+## 📷 Application Screenshot
+
+![IPL Score Predictor](app_screenshot.png)
+
+
 ##  Overview
 
 This project predicts the final first innings score of an IPL match using Machine Learning.
@@ -72,11 +77,7 @@ streamlit run app.py
 
 ---
 
-## Project Screenshot
 
-(Add a screenshot of the application after deployment.)
-
----
 
 ## Author
 
