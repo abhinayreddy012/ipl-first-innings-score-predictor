@@ -1,5 +1,7 @@
 # 🏏 IPL First Innings Score Predictor
 
+## 🚀Live Demo
+https://ipl-first-innings-score-predictor-ffehurc8zkh2exq2vnawq9.streamlit.app/
 ##  Overview
 
 This project predicts the final first innings score of an IPL match using Machine Learning.
